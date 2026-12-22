@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, Check, Images } from 'lucide-react';
 import Seo from '@/components/Seo.jsx';
+import BreadcrumbSchema from '@/components/BreadcrumbSchema.jsx';
 import PageHeader from '@/components/site/PageHeader.jsx';
 import ProjectViewer from '@/components/site/ProjectViewer.jsx';
 import BrowserFrame from '@/components/home/BrowserFrame.jsx';
@@ -41,6 +42,7 @@ export default function CaseStudy() {
   return (
     <div className="leading-normal">
       <Seo title={p.title + ' website case study — PixelFold'} description={cs.summary} path={'/portfolio/' + p.id} />
+      <BreadcrumbSchema trail={[['Portfolio', '/portfolio'], [p.title, '/portfolio/' + p.id]]} />
       <PageHeader
         title={cs.title}
         accent={cs.accent}

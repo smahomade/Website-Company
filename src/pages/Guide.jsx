@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import Seo from '@/components/Seo.jsx';
+import BreadcrumbSchema from '@/components/BreadcrumbSchema.jsx';
 import PageHeader from '@/components/site/PageHeader.jsx';
 import CtaBand from '@/components/home/CtaBand.jsx';
 import { GUIDES } from '@/data/guides.js';
@@ -35,6 +36,7 @@ export default function Guide() {
   return (
     <article className="leading-normal">
       <Seo title={g.seoTitle} description={g.seoDescription} path={'/guides/' + g.id} />
+      <BreadcrumbSchema trail={[['Guides', '/guides'], [g.card, '/guides/' + g.id]]} />
       <PageHeader title={g.title} accent={g.accent} sub={g.intro} />
       <div className="mx-auto max-w-6xl px-5 pb-20 md:px-8 md:pb-28">
         <div className="max-w-3xl">

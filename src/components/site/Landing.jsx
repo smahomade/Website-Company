@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, Check } from 'lucide-react';
 import Seo from '@/components/Seo.jsx';
+import BreadcrumbSchema from '@/components/BreadcrumbSchema.jsx';
 import PageHeader from '@/components/site/PageHeader.jsx';
 import TourFrame from '@/components/site/TourFrame.jsx';
 import BeforeAfter from '@/components/site/BeforeAfter.jsx';
@@ -24,8 +25,9 @@ function HeaderPicture({ p, compare }) {
 /* One landing page: websites for a kind of business, an area or a service (data/sectors.js and
    data/landings.js). What such a site needs, the client work behind it (one project in full, or
    several as cards), that page's questions, and links to the pages beside it. `path` is its
-   address; `related` is { title, links: [[to, label]] }. */
-export default function Landing({ page: s, path, related }) {
+   address; `related` is { title, links: [[to, label]] }; `parent` is the
+   [name, path] of the page above it, if there is one. */
+export default function Landing({ page: s, path, related, parent }) {
   const projects = (s.projects || []).map((id) => PORTFOLIO.find((x) => x.id === id)).filter(Boolean);
   const p = projects[0];
   const faqSchema = JSON.stringify({
@@ -37,6 +39,7 @@ export default function Landing({ page: s, path, related }) {
   return (
     <div className="leading-normal">
       <Seo title={s.seoTitle} description={s.seoDescription} path={path} />
+      <BreadcrumbSchema trail={[...(parent ? [parent] : []), [s.short, path]]} />
       <PageHeader title={s.title} accent={s.accent} sub={s.sub} aside={p && <HeaderPicture p={p} compare={s.compare} />}>
         <Button asChild size="lg">
           <Link to="/quote">

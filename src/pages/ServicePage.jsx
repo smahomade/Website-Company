@@ -9,5 +9,5 @@ export default function ServicePage() {
   const path = '/services/' + id;
   const page = SERVICE_PAGES.find((x) => x.id === id);
   if (!page) return <NotFound />;
-  return <Landing page={page} path={path} related={{ title: 'Also from PixelFold', links: SERVICE_LINKS.filter(([to]) => to !== path) }} />;
+  return <Landing page={page} path={path} parent={['Services', '/services']} related={{ title: 'Also from PixelFold', links: SERVICE_LINKS.filter(([to]) => to !== path) }} />;
 }

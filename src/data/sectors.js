@@ -11,7 +11,7 @@ export const SECTORS = [
     short: 'Salons',
     seoTitle: 'Web Design for Hair and Beauty Salons in London — PixelFold',
     seoDescription:
-      'Websites for hair and beauty salons in London: services and prices, booking, your team and your work, designed around your salon. See the site we built for Top One Salon in Richmond.',
+      'Websites for hair and beauty salons in London: services and prices, booking, your team and your work. See the site we built for Top One Salon in Richmond.',
     title: 'Websites for',
     accent: 'hair and beauty salons.',
     sub: 'A salon website has a few jobs: show the work, list the services and prices, and get people to the booking page. We design and build them for salons in London and across the UK.',
@@ -56,7 +56,7 @@ export const SECTORS = [
     short: 'Tutors and academies',
     seoTitle: 'Web Design for Tutors and Academies in London — PixelFold',
     seoDescription:
-      'Websites for tutors, tuition centres and academies in London: courses set out clearly and an easy way for parents to sign up. See the redesign we built for Raza Academy in Hounslow.',
+      'Websites for tutors, tuition centres and academies in London, with courses set out clearly and easy sign-up. See our redesign for Raza Academy in Hounslow.',
     title: 'Websites for',
     accent: 'tutors and academies.',
     sub: 'Parents want to see what you teach, who it’s for and how to sign up. We design and build websites for tutors, tuition centres and academies in London and across the UK.',
@@ -101,7 +101,7 @@ export const SECTORS = [
     short: 'Therapists and clinics',
     seoTitle: 'Web Design for Therapists and Clinics in London — PixelFold',
     seoDescription:
-      'Websites for therapists, counsellors and clinics in London: treatments explained clearly, a calm design and simple session booking. See the site we built for Change Work Therapies.',
+      'Websites for therapists, counsellors and clinics in London: clear treatments, a calm design and simple booking. See the site built for Change Work Therapies.',
     title: 'Websites for',
     accent: 'therapists and clinics.',
     sub: 'People looking for a therapist want to feel at ease before they get in touch. We design and build websites for therapists, counsellors and clinics in London and across the UK.',

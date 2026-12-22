@@ -28,7 +28,7 @@ export const LOCATIONS = [
     projects: ['top-one-salon'],
     seoTitle: 'Web Design in Richmond, London — PixelFold',
     seoDescription:
-      'Websites for small businesses in Richmond, designed and built by PixelFold. See the site we built for Top One Salon, Richmond’s hair and beauty salon since 2005.',
+      'Websites for small businesses in Richmond, by PixelFold. See the site we built for Top One Salon, Richmond’s hair and beauty salon since 2005.',
     title: 'Web design for',
     accent: 'Richmond businesses.',
     sub: 'We built the website for Top One Salon in Richmond. PixelFold designs and builds websites for small businesses in Richmond and across London.',
@@ -62,7 +62,7 @@ export const LOCATIONS = [
     projects: ['raza-academy'],
     seoTitle: 'Web Design in Hounslow, London — PixelFold',
     seoDescription:
-      'Websites for small businesses in Hounslow, designed and built by PixelFold. See the eight-page redesign we built for Raza Academy, with every page before and after.',
+      'Websites for small businesses in Hounslow, by PixelFold. See the eight-page redesign we built for Raza Academy, with every page before and after.',
     title: 'Web design for',
     accent: 'Hounslow businesses.',
     sub: 'We redesigned the website for Raza Academy in Hounslow. PixelFold designs and builds websites for small businesses in Hounslow and across London.',
@@ -101,7 +101,7 @@ export const SERVICE_PAGES = [
     compare: { before: '/images/case-studies/raza-academy-before-1000.webp', after: '/images/case-studies/raza-academy-1-1000.webp' },
     seoTitle: 'Website Redesign for Small Businesses in London — PixelFold',
     seoDescription:
-      'Website redesign for small businesses: a new look, layouts that work on phones, and the pages you already have in search kept in place. See two client sites before and after.',
+      'Website redesign for small businesses: a new look, layouts that work on phones, and your existing pages kept in place. See two sites before and after.',
     title: 'Website redesign for',
     accent: 'small businesses.',
     sub: 'If your site looks dated, is awkward on a phone or no longer says what you do, we can rebuild it. Drag the handle to see Raza Academy’s home page before and after.',
@@ -146,7 +146,7 @@ export const SERVICE_PAGES = [
     projects: [],
     seoTitle: 'One-Page Websites for Small Businesses — PixelFold',
     seoDescription:
-      'One-page websites for freelancers, sole traders and new businesses: who you are, what you do, where you are and a contact form, on a single page designed around your brand.',
+      'One-page websites for freelancers, sole traders and new businesses: who you are, what you do, where you are and a contact form, designed around your brand.',
     title: 'One-page websites for',
     accent: 'small businesses.',
     sub: 'A single page that covers who you are, what you do, where you are and how to get in touch. It’s our Starter package: the smallest site we build.',
@@ -184,7 +184,7 @@ export const SERVICE_PAGES = [
     id: 'hosting-and-care-plans',
     short: 'Hosting and care plans',
     projects: [],
-    seoTitle: 'Website Hosting and Care Plans for Small Businesses — PixelFold',
+    seoTitle: 'Managed Website Hosting and Care Plans — PixelFold',
     seoDescription:
       'Managed website plans from PixelFold: hosting included, domain set-up handled and changes turned around within 48 hours, on a rolling monthly basis.',
     title: 'Website hosting and',

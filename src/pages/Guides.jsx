@@ -13,7 +13,7 @@ export default function Guides() {
     <div className="leading-normal">
       <Seo
         title="Website Guides for Small Businesses — PixelFold"
-        description="Plain-English guides for small business owners thinking about a website: what decides the cost, how long it takes, which pages you need, and whether a site builder would do."
+        description="Plain-English guides for small business owners: what decides a website’s cost, how long it takes, which pages you need, and whether a site builder would do."
         path="/guides"
       />
       <PageHeader

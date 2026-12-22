@@ -7,9 +7,9 @@ export const GUIDES = [
   {
     id: 'what-decides-website-cost',
     updated: '2026-12-22',
-    seoTitle: 'What Decides the Cost of a Small Business Website? — PixelFold',
+    seoTitle: 'What Decides a Small Business Website’s Cost? — PixelFold',
     seoDescription:
-      'Why website quotes for small businesses differ so much: pages, design, features, content and the costs that carry on after launch. Plus the questions to ask before you accept a quote.',
+      'Why website quotes differ so much: pages, design, features, content and the costs after launch. Plus the questions to ask before you accept a quote.',
     title: 'What decides the cost of',
     accent: 'a small business website?',
     card: 'What decides the cost of a small business website?',
@@ -70,7 +70,7 @@ export const GUIDES = [
   {
     id: 'website-or-instagram',
     updated: '2026-12-22',
-    seoTitle: 'Do I Need a Website If My Business Is on Instagram? — PixelFold',
+    seoTitle: 'Do I Need a Website If I Have Instagram? — PixelFold',
     seoDescription:
       'What Instagram does well for a small business, where a website does a different job, and when a simple one-page site is enough to sit alongside your profile.',
     title: 'Do I need a website if my business is',
@@ -119,9 +119,9 @@ export const GUIDES = [
   {
     id: 'wix-or-custom-website',
     updated: '2026-12-22',
-    seoTitle: 'Wix or a Custom-Built Website for a Small Business? — PixelFold',
+    seoTitle: 'Wix or a Custom Website for a Small Business? — PixelFold',
     seoDescription:
-      'Site builders like Wix and Squarespace compared with a custom-built website: who makes the changes, who owns it, what each is good at, and how to choose for a small business.',
+      'Site builders like Wix and Squarespace compared with a custom-built website: who makes the changes, who owns it, and how to choose for a small business.',
     title: 'Wix or a custom-built website:',
     accent: 'which suits a small business?',
     card: 'Wix or a custom-built website: which suits a small business?',
@@ -222,7 +222,7 @@ export const GUIDES = [
   {
     id: 'how-long-does-a-website-take',
     updated: '2026-12-22',
-    seoTitle: 'How Long Does It Take to Build a Small Business Website? — PixelFold',
+    seoTitle: 'How Long Does a Small Business Website Take? — PixelFold',
     seoDescription:
       'How long a small business website takes to build, what the time goes on, and what you can do to keep a project moving.',
     title: 'How long does it take to build',
