@@ -14,6 +14,9 @@ const pages = {
   contact: () => import('./pages/Contact.jsx'),
   quote: () => import('./pages/Quote.jsx'),
   privacy: () => import('./pages/Privacy.jsx'),
+  sector: () => import('./pages/Sector.jsx'),
+  guides: () => import('./pages/Guides.jsx'),
+  guide: () => import('./pages/Guide.jsx'),
   notFound: () => import('./pages/NotFound.jsx'),
 };
 const HowItWorks = lazy(pages.howItWorks);
@@ -23,6 +26,9 @@ const CaseStudy = lazy(pages.caseStudy);
 const Contact = lazy(pages.contact);
 const Quote = lazy(pages.quote);
 const Privacy = lazy(pages.privacy);
+const Sector = lazy(pages.sector);
+const Guides = lazy(pages.guides);
+const Guide = lazy(pages.guide);
 const NotFound = lazy(pages.notFound);
 
 /* while a page's chunk arrives: the cream its header starts with, a screen tall */
@@ -57,6 +63,9 @@ export default function App() {
         <Route path="contact" element={page(Contact)} />
         <Route path="quote" element={page(Quote)} />
         <Route path="privacy" element={page(Privacy)} />
+        <Route path="web-design/:id" element={page(Sector)} />
+        <Route path="guides" element={page(Guides)} />
+        <Route path="guides/:id" element={page(Guide)} />
 
         {/* Legacy static-site URLs (also redirected at the CDN via public/_redirects) */}
         <Route path="index.html" element={<Navigate to="/" replace />} />

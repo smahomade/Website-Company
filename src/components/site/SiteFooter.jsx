@@ -3,6 +3,7 @@ import { Phone } from 'lucide-react';
 import { CONTACT, LOGO } from '@/lib/site.js';
 import { askAgain } from '@/lib/consent.js';
 import { WhatsAppIcon } from '@/components/Icons.jsx';
+import { SECTORS } from '@/data/sectors.js';
 import Logo from './Logo.jsx';
 
 const NAVIGATE = [
@@ -10,9 +11,13 @@ const NAVIGATE = [
   ['/how-it-works', 'How it works'],
   ['/services', 'Services'],
   ['/portfolio', 'Portfolio'],
+  ['/guides', 'Guides'],
   ['/contact', 'Contact'],
   ['/quote', 'Get a quote'],
 ];
+
+/* The pages for one kind of business each (data/sectors.js) */
+const BUILT_FOR = SECTORS.map((s) => ['/web-design/' + s.id, s.short]);
 
 /* Each opens the Services page on its own package tab */
 const SERVICES = [
@@ -120,6 +125,14 @@ export default function SiteFooter() {
             <ul className="mt-5 space-y-3 text-[15px]">
               <li><Link to="/contact" className={linkClass}>Send a message</Link></li>
               <li>London, UK</li>
+            </ul>
+            <h2 className={headingClass + ' mt-10'}>Websites for</h2>
+            <ul className="mt-5 space-y-3">
+              {BUILT_FOR.map(([to, label]) => (
+                <li key={to}>
+                  <Link to={to} className={linkClass}>{label}</Link>
+                </li>
+              ))}
             </ul>
           </div>
         </div>

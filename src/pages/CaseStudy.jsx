@@ -10,6 +10,7 @@ import Quotes from '@/components/home/Quotes.jsx';
 import { Button } from '@/components/ui/button';
 import { PORTFOLIO } from '@/data/portfolio.js';
 import { HERO_CARDS } from '@/data/heroCards.js';
+import { SECTORS } from '@/data/sectors.js';
 import NotFound from './NotFound.jsx';
 
 /* One client's project (/portfolio/<id>): what they needed, what we built, where it is now, with a
@@ -32,6 +33,7 @@ export default function CaseStudy() {
     return { key: full, src: at(1000), srcSet: `${at(600)} 600w, ${at(1000)} 1000w`, label };
   });
   const card = HERO_CARDS.find((c) => c.name === p.title);
+  const sector = SECTORS.find((s) => s.project === p.id); /* the page for this kind of business */
   const pages = card ? shots.slice(1) : shots; /* the home page is in the header already */
   const host = p.liveUrl ? p.liveUrl.replace(/^https?:\/\//, '').replace(/\/$/, '') : null;
   const h2 = 'font-display text-2xl font-bold tracking-[-0.02em] text-ink';
@@ -126,6 +128,13 @@ export default function CaseStudy() {
                 Book a free consultation <ArrowRight />
               </Link>
             </Button>
+            {sector && (
+              <p className="mt-6">
+                <Link to={'/web-design/' + sector.id} className="inline-flex min-h-11 items-center gap-1.5 font-display font-semibold text-cream underline underline-offset-4 hover:text-orange-soft">
+                  Websites for {sector.name} <ArrowRight aria-hidden="true" className="size-4" />
+                </Link>
+              </p>
+            )}
           </div>
           {next && next !== p && (
             <Link
