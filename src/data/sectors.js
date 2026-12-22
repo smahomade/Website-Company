@@ -56,7 +56,7 @@ export const SECTORS = [
     short: 'Tutors and academies',
     seoTitle: 'Web Design for Tutors and Academies in London — PixelFold',
     seoDescription:
-      'Websites for tutors, tuition centres and academies in London: courses set out clearly and an easy way for parents to sign up. See the redesign we built for Raza Academy in Richmond.',
+      'Websites for tutors, tuition centres and academies in London: courses set out clearly and an easy way for parents to sign up. See the redesign we built for Raza Academy in Hounslow.',
     title: 'Websites for',
     accent: 'tutors and academies.',
     sub: 'Parents want to see what you teach, who it’s for and how to sign up. We design and build websites for tutors, tuition centres and academies in London and across the UK.',
@@ -70,7 +70,7 @@ export const SECTORS = [
       { t: 'Times and location', d: 'When classes run, where they are, and a map.' },
       { t: 'Contact', d: 'A simple way to ask a question before committing.' },
     ],
-    builtIntro: 'Raza Academy offers tuition in maths and Islamic studies, plus home-schooling, from Richmond. We redesigned their whole site.',
+    builtIntro: 'Raza Academy offers tuition in maths and Islamic studies, plus home-schooling, from Hounslow. We redesigned their whole site.',
     faqs: [
       {
         q: 'Can parents register through the website?',

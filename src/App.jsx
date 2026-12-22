@@ -15,6 +15,7 @@ const pages = {
   quote: () => import('./pages/Quote.jsx'),
   privacy: () => import('./pages/Privacy.jsx'),
   sector: () => import('./pages/Sector.jsx'),
+  servicePage: () => import('./pages/ServicePage.jsx'),
   guides: () => import('./pages/Guides.jsx'),
   guide: () => import('./pages/Guide.jsx'),
   notFound: () => import('./pages/NotFound.jsx'),
@@ -27,6 +28,7 @@ const Contact = lazy(pages.contact);
 const Quote = lazy(pages.quote);
 const Privacy = lazy(pages.privacy);
 const Sector = lazy(pages.sector);
+const ServicePage = lazy(pages.servicePage);
 const Guides = lazy(pages.guides);
 const Guide = lazy(pages.guide);
 const NotFound = lazy(pages.notFound);
@@ -64,6 +66,7 @@ export default function App() {
         <Route path="quote" element={page(Quote)} />
         <Route path="privacy" element={page(Privacy)} />
         <Route path="web-design/:id" element={page(Sector)} />
+        <Route path="services/:id" element={page(ServicePage)} />
         <Route path="guides" element={page(Guides)} />
         <Route path="guides/:id" element={page(Guide)} />
 

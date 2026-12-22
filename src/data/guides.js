@@ -116,4 +116,150 @@ export const GUIDES = [
       },
     ],
   },
+  {
+    id: 'wix-or-custom-website',
+    updated: '2026-12-22',
+    seoTitle: 'Wix or a Custom-Built Website for a Small Business? — PixelFold',
+    seoDescription:
+      'Site builders like Wix and Squarespace compared with a custom-built website: who makes the changes, who owns it, what each is good at, and how to choose for a small business.',
+    title: 'Wix or a custom-built website:',
+    accent: 'which suits a small business?',
+    card: 'Wix or a custom-built website: which suits a small business?',
+    intro:
+      'Both can give you a good website. They differ in who does the work, who can change it afterwards and what you’re left holding, so the right one depends on how you want to run it.',
+    sections: [
+      {
+        h: 'What a site builder gives you',
+        p: ['Wix, Squarespace and similar services let you pick a template and fill it in yourself, for a monthly fee.'],
+        list: [
+          ['You can change it yourself.', 'Text, photos and pages are edited by dragging and dropping, with no code.'],
+          ['Hosting is part of the fee.', 'There’s nothing separate to set up.'],
+          ['The design starts from a template.', 'You can adjust it, within what the template and the builder allow.'],
+          ['The site stays on that platform.', 'It can’t be lifted out and hosted somewhere else as it is, so moving later means rebuilding.'],
+          ['Your time is the main cost.', 'Choosing a template, writing, arranging and fixing the phone layout is all yours to do.'],
+        ],
+      },
+      {
+        h: 'What a custom-built website gives you',
+        p: ['A custom site is designed and coded for your business by someone else.'],
+        list: [
+          ['The design is drawn around your brand.', 'It isn’t limited to what a template offers.'],
+          ['It can be yours outright.', 'With a one-off build you get the files and can host them where you like.'],
+          ['Someone else does the work.', 'You give feedback; you don’t build.'],
+          ['Changes usually need a developer.', 'Unless you know how to code or an editor is built in, updates go through whoever looks after the site.'],
+        ],
+      },
+      {
+        h: 'How to choose',
+        list: [
+          ['A builder suits you if', 'you’re comfortable doing it yourself, want to change things often on your own, and a template look is fine for now.'],
+          ['A custom build suits you if', 'you’d rather hand the job over, want a design that’s yours, or need something a template doesn’t do.'],
+          ['There’s a middle route.', 'A designer can also build or tidy up a site on Wix or WordPress, so it’s done for you and you can still edit it afterwards.'],
+        ],
+      },
+      {
+        h: 'Where PixelFold fits',
+        p: [
+          'We build custom sites, as one-off builds you own or on managed plans where we host the site and make the changes. We also work on existing sites, including ones on Wix and WordPress.',
+        ],
+        links: [
+          ['/services', 'See the packages'],
+          ['/services/website-redesign', 'Help with a site you already have'],
+        ],
+      },
+    ],
+  },
+  {
+    id: 'what-pages-does-a-website-need',
+    updated: '2026-12-22',
+    seoTitle: 'What Pages Does a Small Business Website Need? — PixelFold',
+    seoDescription:
+      'The pages a small business website needs, the ones worth adding, and how to tell whether one page is enough or you need several.',
+    title: 'What pages does a small business',
+    accent: 'website need?',
+    card: 'What pages does a small business website need?',
+    intro:
+      'Fewer than most people expect. A visitor wants to know what you do, whether you’re right for them and how to reach you. Every page should help with one of those.',
+    sections: [
+      {
+        h: 'The four most sites start with',
+        list: [
+          ['Home.', 'What you do, who it’s for and where you are, with a clear next step.'],
+          ['Services.', 'What you offer, in enough detail to answer the obvious questions, with prices where you want them shown.'],
+          ['About.', 'Who is behind the business, and how you work.'],
+          ['Contact.', 'How to reach you, your address and opening hours if you have premises, and a map.'],
+        ],
+      },
+      {
+        h: 'Pages worth adding when they apply',
+        list: [
+          ['Gallery or portfolio.', 'If your work is visual, show it.'],
+          ['Testimonials.', 'What customers have said, in their own words and with their permission.'],
+          ['Booking.', 'If people book appointments or sessions, a page that takes them straight there.'],
+          ['Questions.', 'The things you’re asked every week, answered once.'],
+          ['A page per service.', 'When services are different enough that each needs its own explanation.'],
+        ],
+      },
+      {
+        h: 'The one people forget',
+        p: [
+          'If your site has a contact form or uses analytics, it collects personal information, and UK data protection law expects you to tell visitors what you collect and why. That’s a privacy page.',
+        ],
+      },
+      {
+        h: 'One page or several?',
+        p: [
+          'All of the above can be sections of a single page if there isn’t much to say under each. That suits freelancers, sole traders and new businesses.',
+          'Several pages make sense when a section grows long enough that people would have to scroll past a lot to find what they came for.',
+        ],
+        links: [
+          ['/services/one-page-websites', 'One-page websites'],
+          ['/services?package=business#services', 'Business sites, 3–6 pages'],
+        ],
+      },
+    ],
+  },
+  {
+    id: 'how-long-does-a-website-take',
+    updated: '2026-12-22',
+    seoTitle: 'How Long Does It Take to Build a Small Business Website? — PixelFold',
+    seoDescription:
+      'How long a small business website takes to build, what the time goes on, and what you can do to keep a project moving.',
+    title: 'How long does it take to build',
+    accent: 'a small business website?',
+    card: 'How long does it take to build a small business website?',
+    intro:
+      'For our projects, most land somewhere between 2–6 weeks on average. Where a project falls in that range has less to do with the building than with everything around it.',
+    sections: [
+      {
+        h: 'Where the time goes',
+        list: [
+          ['The number of pages.', 'One page is quicker than six, and six is quicker than forty.'],
+          ['Design rounds.', 'How many ideas are tried before one is right.'],
+          ['Content.', 'Waiting for text and photos is the most common reason a project stalls.'],
+          ['Changes mid-build.', 'New ideas are welcome, and each one adds time.'],
+          ['Features.', 'Booking, log-ins or an editor take longer than pages that only show information.'],
+        ],
+      },
+      {
+        h: 'The four stages',
+        list: [
+          ['Consultation.', 'A conversation about the business, what you like and where you’re starting from.'],
+          ['Design.', 'The layout is sketched and designed around your brand, and you see it before anything is coded.'],
+          ['Build.', 'The site is built and tested on real devices, and you see progress as it happens.'],
+          ['Launch.', 'Once it’s signed off, the site goes live and is handed over with an explanation of the domain, security and hosting.'],
+        ],
+        links: [['/how-it-works', 'How it works, step by step']],
+      },
+      {
+        h: 'What keeps a project moving',
+        list: [
+          ['Have the content ready.', 'Even rough text and phone photos give the design something real to work with.'],
+          ['Reply to feedback requests quickly.', 'The more responsive you are, the faster things move.'],
+          ['Have one person decide.', 'Feedback from one voice is quicker to act on than feedback from several.'],
+          ['Sort the domain early.', 'If you already own a web address, find the log-in before launch week.'],
+        ],
+      },
+    ],
+  },
 ];

@@ -5,6 +5,7 @@ import { HeadContext } from './components/Seo.jsx';
 import { PORTFOLIO } from './data/portfolio.js';
 import { SECTORS } from './data/sectors.js';
 import { GUIDES } from './data/guides.js';
+import { LOCATIONS, SERVICE_PAGES } from './data/landings.js';
 
 /* Built at build time (vite build --ssr) and run by scripts/prerender.mjs, which saves every
    page below as finished HTML, so link previews and search engines get each page's own title,
@@ -13,6 +14,8 @@ export const ROUTES = [
   '/', '/how-it-works', '/services', '/portfolio', '/contact', '/quote', '/privacy',
   ...PORTFOLIO.map((p) => '/portfolio/' + p.id),
   ...SECTORS.map((s) => '/web-design/' + s.id),
+  ...LOCATIONS.map((l) => '/web-design/' + l.id),
+  ...SERVICE_PAGES.map((s) => '/services/' + s.id),
   '/guides',
   ...GUIDES.map((g) => '/guides/' + g.id),
 ];

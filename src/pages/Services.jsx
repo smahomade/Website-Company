@@ -12,6 +12,7 @@ import { Button } from '@/components/ui/button';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { WhatsAppIcon } from '@/components/Icons.jsx';
 import { SERVICES, SERVICE_TABS } from '@/data/services.js';
+import { SERVICE_LINKS } from '@/data/landings.js';
 import { HERO_CARDS } from '@/data/heroCards.js';
 import { CONTACT } from '@/lib/site.js';
 import { cn } from '@/lib/utils';
@@ -372,6 +373,14 @@ export default function Services() {
           </Tabs>
 
           <NotSure />
+          <p className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-1 text-[15px]">
+            <span className="font-display font-bold text-ink">More detail:</span>
+            {SERVICE_LINKS.map(([to, label]) => (
+              <Link key={to} to={to} className="inline-flex min-h-11 items-center font-semibold text-ink underline underline-offset-2 hover:text-orange-ink">
+                {label}
+              </Link>
+            ))}
+          </p>
         </div>
       </section>
 

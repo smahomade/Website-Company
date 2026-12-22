@@ -4,7 +4,7 @@ import Seo from '@/components/Seo.jsx';
 import PageHeader from '@/components/site/PageHeader.jsx';
 import CtaBand from '@/components/home/CtaBand.jsx';
 import { GUIDES } from '@/data/guides.js';
-import { SECTORS } from '@/data/sectors.js';
+import { LOCATION_LINKS, SECTOR_LINKS, SERVICE_LINKS } from '@/data/landings.js';
 import { longDate } from './Guide.jsx';
 
 /* The list of guides (/guides), and the "websites for" pages underneath */
@@ -13,7 +13,7 @@ export default function Guides() {
     <div className="leading-normal">
       <Seo
         title="Website Guides for Small Businesses — PixelFold"
-        description="Plain-English guides for small business owners thinking about a website: what decides the cost, whether you need one alongside Instagram, and what to ask before you buy."
+        description="Plain-English guides for small business owners thinking about a website: what decides the cost, how long it takes, which pages you need, and whether a site builder would do."
         path="/guides"
       />
       <PageHeader
@@ -43,12 +43,12 @@ export default function Guides() {
             ))}
           </ul>
 
-          <h2 className="mt-16 font-display text-2xl font-bold tracking-[-0.02em] text-ink">Websites for your kind of business</h2>
+          <h2 className="mt-16 font-display text-2xl font-bold tracking-[-0.02em] text-ink">More from PixelFold</h2>
           <ul className="mt-5 flex flex-wrap gap-x-8 gap-y-1">
-            {SECTORS.map((s) => (
-              <li key={s.id}>
-                <Link to={'/web-design/' + s.id} className="inline-flex min-h-11 items-center text-[17px] font-semibold text-ink underline underline-offset-2 hover:text-orange-ink">
-                  {s.short}
+            {[...SECTOR_LINKS, ...LOCATION_LINKS, ...SERVICE_LINKS].map(([to, label]) => (
+              <li key={to}>
+                <Link to={to} className="inline-flex min-h-11 items-center text-[17px] font-semibold text-ink underline underline-offset-2 hover:text-orange-ink">
+                  {label}
                 </Link>
               </li>
             ))}

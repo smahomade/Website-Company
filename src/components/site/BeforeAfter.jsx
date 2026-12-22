@@ -4,16 +4,16 @@ import { ChevronsLeftRight } from 'lucide-react';
 /* An inline before/after slider. Both screenshots are tall full-page captures, so only their tops
    show. An invisible range input on top drives the divider, so mouse, touch and keys all work, and
    the handle shows the keyboard focus. */
-export default function BeforeAfter({ before, after, label, caption, className }) {
+export default function BeforeAfter({ before, after, label, caption, className, eager = false }) {
   const [pct, setPct] = useState(38);
   return (
     <figure className={className}>
       <div className="relative aspect-[16/10] overflow-hidden rounded-[24px] border border-ink/10 bg-sand shadow-md">
-        <img src={after} alt={label + ', after'} loading="lazy" className="absolute inset-0 size-full object-cover object-top" />
+        <img src={after} alt={label + ', after'} loading={eager ? undefined : 'lazy'} className="absolute inset-0 size-full object-cover object-top" />
         <img
           src={before}
           alt={label + ', before'}
-          loading="lazy"
+          loading={eager ? undefined : 'lazy'}
           className="absolute inset-0 size-full object-cover object-top"
           style={{ clipPath: 'inset(0 ' + (100 - pct) + '% 0 0)' }}
         />

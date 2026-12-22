@@ -5,6 +5,7 @@ import Work from '@/components/home/Work.jsx';
 import Process from '@/components/home/Process.jsx';
 import Benefits from '@/components/home/Benefits.jsx';
 import Plans from '@/components/home/Plans.jsx';
+import Explore from '@/components/home/Explore.jsx';
 import Quotes from '@/components/home/Quotes.jsx';
 import Faq from '@/components/home/Faq.jsx';
 import CtaBand from '@/components/home/CtaBand.jsx';
@@ -26,6 +27,7 @@ export default function Home() {
       <Process />
       <Benefits />
       <Plans />
+      <Explore />
       <Quotes />
       <Faq />
       <CtaBand />

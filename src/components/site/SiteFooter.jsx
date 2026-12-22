@@ -3,7 +3,7 @@ import { Phone } from 'lucide-react';
 import { CONTACT, LOGO } from '@/lib/site.js';
 import { askAgain } from '@/lib/consent.js';
 import { WhatsAppIcon } from '@/components/Icons.jsx';
-import { SECTORS } from '@/data/sectors.js';
+import { LOCATION_LINKS, SECTOR_LINKS } from '@/data/landings.js';
 import Logo from './Logo.jsx';
 
 const NAVIGATE = [
@@ -16,16 +16,17 @@ const NAVIGATE = [
   ['/quote', 'Get a quote'],
 ];
 
-/* The pages for one kind of business each (data/sectors.js) */
-const BUILT_FOR = SECTORS.map((s) => ['/web-design/' + s.id, s.short]);
+/* The pages for one kind of business or one area each (data/sectors.js, data/landings.js) */
+const BUILT_FOR = [...SECTOR_LINKS, ...LOCATION_LINKS.map(([to, label]) => [to, label + ' businesses'])];
 
-/* Each opens the Services page on its own package tab */
+/* The first three open the Services page on that package's tab; the rest are pages of their own */
 const SERVICES = [
   ['/services?package=starter#services', 'Starter websites'],
   ['/services?package=business#services', 'Business websites'],
   ['/services?package=custom#services', 'Custom builds'],
-  ['/services?package=custom#services', 'Help with your existing site'],
-  ['/services?package=starter#services', 'Hosting and care plans'],
+  ['/services/website-redesign', 'Website redesign'],
+  ['/services/one-page-websites', 'One-page websites'],
+  ['/services/hosting-and-care-plans', 'Hosting and care plans'],
 ];
 
 /* The footer's watermark: the cat from the logo, very faint, rising out of the bottom-right corner,
