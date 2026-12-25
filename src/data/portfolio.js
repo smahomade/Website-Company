@@ -13,13 +13,16 @@ const CWT_NEW = R2 + '/screenshots/ChangeWorkTherapies/FullWebsiteScreenieCWT-ne
    `caseStudy` is the project's own page (/portfolio/<id>): only what we know
    to be true about the job, no invented figures. Its `shots` names small
    copies of the first three slides, cropped to the top of each page, in
-   public/images/case-studies (<shots>-<n>-600.webp and -1000.webp). */
+   public/images/case-studies (<shots>-<n>-600.webp and -1000.webp).
+   `note` is the short line under the name on the portfolio page: where the client is (only
+   where we know it) and what kind of job it was. */
 export const PORTFOLIO = [
   {
     id: 'raza-academy',
     typeLabel: 'Business Build',
     industry: 'Education',
     title: 'Raza Academy',
+    note: 'Hounslow · full redesign',
     desc: 'An 8-page full redesign for a Hounslow-based Islamic education provider. New look, cleaner layout and a smoother user journey — covering courses, home-schooling, registration and contact. Completed and live.',
     preview: R2 + '/screenshots/Raza/raza-academy-banner.JPG',
     previewPos: 'center 12%',
@@ -54,6 +57,7 @@ export const PORTFOLIO = [
     typeLabel: 'Custom Build',
     industry: 'Beauty & Hair',
     title: 'Top One Salon',
+    note: 'Richmond · built from scratch',
     desc: 'A fully bespoke website built from scratch — 24 core pages covering hair services, beauty treatments, collections, team profiles, pricing, offers, careers and more, plus their existing SEO pages re-created alongside them, for 40+ pages in all. Now live at topone.co.uk.',
     preview: R2 + '/screenshots/TopOne/top-one-banner.JPG',
     status: 'live',
@@ -92,6 +96,7 @@ export const PORTFOLIO = [
     typeLabel: 'Business Build',
     industry: 'Therapy & Wellbeing',
     title: 'Change Work Therapies',
+    note: 'Calm, trust-led design',
     desc: 'A custom seven-page website for a therapy practice — covering treatments, clinic details, client testimonials and online session booking, wrapped in a calm, trust-led design.',
     preview: R2 + '/screenshots/ChangeWorkTherapies/changeworktherapies-banner.JPG',
     status: 'live',
